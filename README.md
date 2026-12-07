@@ -1,6 +1,8 @@
   <h1>Team Gramoxone</h1>
 
   <h2>온더훅 (On The Hook)</h2>
+  <p>메신저 형식의 여성향 연애 시뮬레이션 게임입니다.</p>
+  <p>*Android판은 Google Play 게임즈로 로그인해 세이브를 Google 계정에 저장할 수 있어요.</p>
   <ul>
     <li><a href="https://play.google.com/store/apps/details?id=team.gramoxone.onthehook">Google Play</a></li>
     <li><a href="https://apps.apple.com/app/id1445466436">App Store</a></li>
